@@ -1,7 +1,6 @@
 This page will be updated as I learn more.
 
 **Learn the basics of encryption**
-* What makes an effective encryption algorithm?
 * How is a key used to encrypt/decrypt a file? 
     * [Information found here](https://www.slideshare.net/RashmiBurugupalli/basic-encryption-and-decryption)
     * Additive
@@ -14,3 +13,7 @@ This page will be updated as I learn more.
     * In some cases a key isn't even needed, usually involves some kind of agreed upon method of deciphering. This also results in codes being easier to break.
 * Is a more complicated encryption method better, or is it best to keep it simple?
     * More complex seems to be better (harder to break)
+
+**Unexpected learning outcomes**
+* .txt files have data about encoding that determine what character set should be used
+    * While testing, I output a .txt file containing only the ascii table backwards. I was surprised to find notepad displaying these bytes as some kind of Asian character set
