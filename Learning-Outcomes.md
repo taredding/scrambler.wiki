@@ -3,7 +3,7 @@ This page will be updated as I learn more.
 **Learn the basics of encryption**
 * What makes an effective encryption algorithm?
 * How is a key used to encrypt/decrypt a file? 
-    * [https://www.slideshare.net/RashmiBurugupalli/basic-encryption-and-decryption](Information found here)
+    * [Information found here](https://www.slideshare.net/RashmiBurugupalli/basic-encryption-and-decryption)
     * Additive
         * Add part of the key to each byte, simple but easy to break
         * Uses modular division to "loop around" to beginning of alphabet when adding exceeds a boundary
