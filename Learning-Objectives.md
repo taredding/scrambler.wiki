@@ -1,5 +1,3 @@
-# Learning Objectives
-
 **Learn the syntax of C#**
 * Method declaration
 * Standard library method names
