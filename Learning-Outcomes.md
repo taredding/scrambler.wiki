@@ -17,3 +17,5 @@ This page will be updated as I learn more.
 **Unexpected learning outcomes**
 * .txt files have data about encoding that determine what character set should be used
     * While testing, I output a .txt file containing only the ascii table backwards. I was surprised to find notepad displaying these bytes as some kind of Asian character set
+* Using "touch" command in a command line not only makes it seem like a file was just edited, it also creates the file ig it doesn't exist
+    * Found this out making a .gitignore file from command line
