@@ -12,6 +12,12 @@ This page will be updated as I learn more.
 * If classes across multiple files are under the same namespace, they don't seem to require imports
 * Visual Studio Code was ok up until I wanted to create a GUI, but Visual Studio seems to have more features.
 
+**Learn about the .NET framework**
+* What exactly is it?
+    * A framework created by Microsoft to be used mostly on windows. It allows different languages to "communicate" with each other, a library, and much much more. 
+* What makes it unique/useful?
+    * It provides a lot of support for programming for Microsoft Windows.
+
 **Learn the basics of encryption**
 * How is a key used to encrypt/decrypt a file? 
     * [Information found here](https://www.slideshare.net/RashmiBurugupalli/basic-encryption-and-decryption)
