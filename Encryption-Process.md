@@ -1,5 +1,3 @@
-Until this project in finished, this page should be considered a plan that will be implemented later.
- 
 1. A substitution table is generated with the Additive method, using a value derived from the key. 
 2. Each byte of the input file is replaced with the corresponding byte in the substitution table.
 3. The Vigenere Cipher is used on the bytes in the file, using the user's key.
