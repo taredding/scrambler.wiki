@@ -1,4 +1,15 @@
 This page will be updated as I learn more.
+**Learn the syntax of C#**
+* The general syntax seems to be almost exactly the same as java
+* Some slight differences from java:
+    * Certain fields such as array length seem to map the field to a getter while keeping notation that would normally indicate direct access (ie arrayName.Length seems like it gives direct access to the length field but in actuality uses a getter method)
+    * Capitalization guidelines are slightly different
+        * Use pascal case for public fields
+        * Use camel case for parameter names
+* Method/class documentation uses xml commented out with '///'
+* Exceptions seem to work the same way as java, although some of the exceptions I'm used to are missing such as an equivalent to FileNotFoundException
+* If classes across multiple files are under the same namespace, they don't seem to require imports
+* Visual Studio Code was ok up until I wanted to create a GUI, but Visual Studio seems to have more features.
 
 **Learn the basics of encryption**
 * How is a key used to encrypt/decrypt a file? 
@@ -13,6 +24,7 @@ This page will be updated as I learn more.
     * In some cases a key isn't even needed, usually involves some kind of agreed upon method of deciphering. This also results in codes being easier to break.
 * Is a more complicated encryption method better, or is it best to keep it simple?
     * More complex seems to be better (harder to break)
+* Encryption algorithms aren't really hidden for the public, the secret is to make an encryption algorithm that, even when known, isn't crackable faster than brute forcing every key possibility
 
 **Unexpected learning outcomes**
 * .txt files have data about encoding that determine what character set should be used
